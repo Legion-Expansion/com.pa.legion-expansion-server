@@ -110,6 +110,11 @@
     "died": {
       "audio_cue": "/SE/Death/Veh_small",
       "effect_scale": 1.0
+    },
+    "captured": {
+      "effect_spec": "/pa/effects/specs/capture_fx.pfx",
+      "effect_scale": 0.45,
+      "effect_attached": true
     }
   },
   "audio": {
